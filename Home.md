@@ -1,1 +1,1 @@
-Welcome to the Verkefni-7-8 wiki!
+Velkomin í Verkefni 7-8
